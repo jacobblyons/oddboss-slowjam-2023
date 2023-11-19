@@ -7,8 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://csabb50trhlb" path="res://scenes/world/buildings/building_4.tscn" id="6_riqco"]
 [ext_resource type="PackedScene" uid="uid://ecyffvft5pw" path="res://scenes/world/buildings/building_5.tscn" id="7_g57uw"]
 [ext_resource type="PackedScene" uid="uid://bae0jbdskhouq" path="res://scenes/world/buildings/building_7.tscn" id="8_skmhx"]
-[ext_resource type="PackedScene" uid="uid://bmpm5ry4lygsr" path="res://scenes/world/party_zone.tscn" id="9_c0sld"]
 [ext_resource type="PackedScene" uid="uid://2x744ylah8uq" path="res://scenes/world/roads/sidewalk_road.tscn" id="9_o65l8"]
+[ext_resource type="PackedScene" uid="uid://ky284upavot3" path="res://scenes/world/buildings/building_spawn.tscn" id="10_vp4cp"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_whydk"]
 sky_top_color = Color(0, 0.262745, 0.321569, 1)
@@ -74,6 +74,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72.467, 0, -48.8457)
 [node name="building2" parent="block1/buildings" instance=ExtResource("4_31k6g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, -61)
 
+[node name="building2" parent="block1/buildings/building2" instance=ExtResource("4_31k6g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.9415, 0, 103.542)
+
 [node name="building_9" parent="block1/buildings" instance=ExtResource("5_jsoo2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.33252, 0, -48.7612)
 
@@ -106,6 +109,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.79465, 0, -24)
 [node name="sidwalk_road5" parent="block1/sidewalks" instance=ExtResource("9_o65l8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.6158, 0, -24)
 
+[node name="sidwalk_road6" parent="block1/sidewalks" instance=ExtResource("9_o65l8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.0876, 0, -24.0735)
+
+[node name="sidwalk_road7" parent="block1/sidewalks" instance=ExtResource("9_o65l8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.8167, 0, -24.0093)
+
 [node name="Path3D" type="Path3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
 curve = SubResource("Curve3D_7v47x")
@@ -117,5 +126,5 @@ transform = Transform3D(0.208492, 0, -0.978024, 0, 1, 0, 0.978024, 0, 0.208492, 
 transform = Transform3D(0.066543, 0, -0.997782, 0, 1, 0, 0.997782, 0, 0.066543, 14.127, 7.6973e-06, -28.8651)
 progress = 101.421
 
-[node name="party_zone" parent="." instance=ExtResource("9_c0sld")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.6093, 0.716129, 11.6539)
+[node name="Node3D" parent="." instance=ExtResource("10_vp4cp")]
+transform = Transform3D(1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 79.0416, 0.0440216, 4.27142)

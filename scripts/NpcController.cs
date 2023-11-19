@@ -1,5 +1,4 @@
-using System;
-using System.Collections;
+
 using System.Linq;
 using Godot;
 
@@ -28,6 +27,8 @@ public partial class NpcController : RigidBody3D
     public TargetNode originalTarget;
     [Export]
     public float distanceToTargetOppositeOfAlien = 5.0f;
+    [Export]
+    public float distanceInFrontOfPlayerToLookAt = 0.5f;
     [Export]
     public float distanceBeforeAbandoningEscape = 5.0f;
 
@@ -134,7 +135,10 @@ public partial class NpcController : RigidBody3D
         }
         // move npc
         // Calculate target rotation
-        var newTransform = GlobalTransform.LookingAt(GlobalPosition - dir, Vector3.Up);
+        var dirToLook = new Vector3(dir.X, 0, dir.Z).Normalized();
+        var pointInFrontOfNpc = GlobalPosition - (dirToLook * distanceInFrontOfPlayerToLookAt);
+        
+        var newTransform = GlobalTransform.LookingAt(pointInFrontOfNpc, Vector3.Up);
         Quaternion targetRotation = new Quaternion(newTransform.Basis);
 
         // Interpolate rotation

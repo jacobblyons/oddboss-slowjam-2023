@@ -1,6 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://cgjxg6t87c735"]
+[gd_scene load_steps=4 format=3 uid="uid://cgjxg6t87c735"]
 
 [ext_resource type="PackedScene" uid="uid://bdrhf3wfls4w7" path="res://scenes/world/buildings/building_2_corner.tscn" id="1_sgu4s"]
+[ext_resource type="PackedScene" uid="uid://4lmpndbvo63j" path="res://scenes/world/door.tscn" id="2_gd185"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ncbqo"]
+size = Vector3(44.693, 74.9997, 45.2944)
 
 [node name="building2" type="Node3D"]
 
@@ -16,3 +20,23 @@ transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 
 
 [node name="Corner4" parent="Pivot" instance=ExtResource("1_sgu4s")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="StaticBody" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.82712, 0, 8.0022)
+collision_layer = 17
+
+[node name="CollisionBox" type="CollisionShape3D" parent="StaticBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.82588, 37.0652, -7.78889)
+shape = SubResource("BoxShape3D_ncbqo")
+
+[node name="door" parent="." instance=ExtResource("2_gd185")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.915, 0, 0)
+
+[node name="door2" parent="." instance=ExtResource("2_gd185")]
+transform = Transform3D(-0.999784, 0, -0.0207854, 0, 1, 0, 0.0207854, 0, -0.999784, -0.214922, -3.8147e-06, -23.9459)
+
+[node name="door3" parent="." instance=ExtResource("2_gd185")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.2674, 0, 0)
+
+[node name="door4" parent="." instance=ExtResource("2_gd185")]
+transform = Transform3D(-0.999784, 0, -0.0207854, 0, 1, 0, 0.0207854, 0, -0.999784, 0.197094, -3.8147e-06, 23.9473)
