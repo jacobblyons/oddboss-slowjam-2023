@@ -1,10 +1,14 @@
-[gd_scene load_steps=4 format=3 uid="uid://ky284upavot3"]
+[gd_scene load_steps=6 format=3 uid="uid://ky284upavot3"]
 
 [ext_resource type="Texture2D" uid="uid://cisisxylb585m" path="res://assets/buildings/SPAWN (Color Revisions Still Needed).png" id="1_l3ku7"]
 [ext_resource type="ArrayMesh" uid="uid://ctc2vyeenke8p" path="res://assets/buildings/SPAWN (Color Revisions Still Needed).obj" id="2_4c1wt"]
+[ext_resource type="PackedScene" uid="uid://bmpm5ry4lygsr" path="res://scenes/world/party_zone.tscn" id="3_ddros"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vhjp6"]
 albedo_texture = ExtResource("1_l3ku7")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m7b0e"]
+size = Vector3(24.045, 26.3087, 16.026)
 
 [node name="Node3D" type="Node3D"]
 
@@ -15,3 +19,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.022, 0, -10.1238)
 material_override = SubResource("StandardMaterial3D_vhjp6")
 mesh = ExtResource("2_4c1wt")
 skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Pivot"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pivot/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.0398, 13.3315, 8.21698)
+shape = SubResource("BoxShape3D_m7b0e")
+
+[node name="party_zone" parent="." instance=ExtResource("3_ddros")]
+transform = Transform3D(1.755, 0, 0, 0, 1.755, 0, 0, 0, 1.755, -0.42749, 0, 6.87915)
