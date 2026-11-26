@@ -24,7 +24,7 @@
 [ext_resource type="PackedScene" uid="uid://ckxi48ksino4p" path="res://scenes/world/roads/Rd_dbl_str_03.tscn" id="21_xea0o"]
 [ext_resource type="PackedScene" uid="uid://6pm17b8ccreu" path="res://scenes/world/objects/bench.tscn" id="22_vwe1r"]
 [ext_resource type="PackedScene" uid="uid://bg5g1uyg5w67l" path="res://scenes/world/objects/bus stop.tscn" id="23_0penf"]
-[ext_resource type="PackedScene" path="res://scenes/npc/types/pathfollow.tscn" id="23_kpcud"]
+[ext_resource type="PackedScene" uid="uid://cwsngktyyvi8k" path="res://scenes/npc/types/pathfollow.tscn" id="23_kpcud"]
 [ext_resource type="PackedScene" uid="uid://d0jqovhhq3f5h" path="res://scenes/world/objects/lamp.tscn" id="24_tn25v"]
 [ext_resource type="PackedScene" uid="uid://otqt47ncnx3r" path="res://scenes/world/objects/trash.tscn" id="25_va6ut"]
 [ext_resource type="PackedScene" uid="uid://6gksfywus7qd" path="res://scenes/world/objects/tree.tscn" id="26_oxlff"]
@@ -459,7 +459,7 @@ transform = Transform3D(-0.0034068, 0, -0.999995, 0, 1, 0, 0.999995, 0, -0.00340
 progress = 452.17
 
 [node name="TaxiPathFollow6" parent="TaxiPath_1" instance=ExtResource("2_nevbj")]
-transform = Transform3D(0.999134, 0, -0.0416199, 0, 1, 0, 0.0416199, 0, 0.999134, 113.026, -4.88311e-05, 4.16193)
+transform = Transform3D(0.999134, 0, -0.04162, 0, 1, 0, 0.04162, 0, 0.999134, 113.026, -4.88311e-05, 4.16193)
 progress = 723.471
 
 [node name="TaxiPath_2" type="Path3D" parent="."]
@@ -488,11 +488,11 @@ PathFollowScene = ExtResource("23_kpcud")
 spawnPeriodInSeconds = 0.5
 
 [node name="PathFollow3D" type="PathFollow3D" parent="PawPatrol/Path3D"]
-transform = Transform3D(-0.999949, 4.77871e-07, 0.0100958, 4.79163e-07, 1, 1.25562e-07, -0.0100958, 1.30393e-07, -0.999949, -30.784, 3.55686e-06, 50.2747)
+transform = Transform3D(-0.999949, 3.82905e-06, 0.0100958, 3.83052e-06, 1, 1.25562e-07, -0.0100958, 1.64228e-07, -0.999949, -30.784, 3.55686e-06, 50.2747)
 progress = 25.0635
 
 [node name="PathFollow3D2" type="PathFollow3D" parent="PawPatrol/Path3D"]
-transform = Transform3D(-0.991601, 4.61318e-07, -0.129323, 4.57939e-07, 1, 5.58536e-08, 0.129323, -3.83769e-09, -0.991601, -27.7418, -4.3137e-06, 100.275)
+transform = Transform3D(-0.991601, 3.78453e-06, -0.129323, 3.80929e-06, 1, 5.58536e-08, 0.129323, -4.37246e-07, -0.991601, -27.7418, -4.3137e-06, 100.275)
 progress = 75.1905
 
 [node name="dog" parent="PawPatrol" node_paths=PackedStringArray("Path") instance=ExtResource("21_urndf")]
